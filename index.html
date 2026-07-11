@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" translate="no" class="notranslate">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Partido Político PAZ Nicolás Romero">
+    <meta name="author" content="PAZ Nicolás Romero">
+ <!--   <link rel="icon" href="images/favicon-453a61b46d86c616807257e425379761.png%3Fvsn=d">-->
+<link rel="icon" href="/favicon.png">
+    <meta name="google" content="translate" />
+
+    <!-- for Facebook -->
+    <meta name="facebook-domain-verification" content="7yg2yme12f2vi0zmhk5t86thnc2gp8" />
+    <meta property="og:title" content="Partido Paz | Nicolás Romero" />
+    <meta property="og:type" content="article" />
+    <meta property="og:image" content="https://imgix.cosmicjs.com/c8b74f40-56eb-11e8-a098-e1c5d0edce44-banner-no-logo.png" />
+    <meta property="og:description" content="Partido Político PAZ Nicolás Romero" />
+
+    <!-- for Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Partido Paz | Nicolás Romero" />
+    <meta name="twitter:description" content="Partido Político PAZ Nicolás Romero" />
+    <meta name="twitter:image" content="https://imgix.cosmicjs.com/c8b74f40-56eb-11e8-a098-e1c5d0edce44-banner-no-logo.png" />
+
+    <title>Partido Paz | Nicolás Romero</title>
+
+    <link rel="stylesheet" href="css/app-b29e3a840546f2c52d95b6755ef618f0.css%3Fvsn=d.css" media="screen,projected" %>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat|Roboto+Condensed|Roboto+Slab:400,700" rel="stylesheet">
+
+    <!-- Global Site Tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-110054507-1"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments)};
+    gtag('js', new Date());
+
+    gtag('config', 'UA-110054507-1');
+    gtag('config', 'AW-806508837');
+    </script>
+
+    <script>
+     function withTimeout(callback, opt_timeout) {
+       var called = false;
+       function fn() {
+         if (!called) {
+           called = true;
+           callback();
+         }
+       }
+       setTimeout(fn, opt_timeout || 1000);
+       return fn;
+     }
+
+     function linkClick(url, category, label, replace = true) {
+       if (typeof(dataLayer) !== "undefined") {
+         dataLayer.push({
+           "event": "site_event",
+           "event_action": "click",
+           "event_category": category,
+           "event_label": label,
+           "eventCallback": withTimeout(() => {
+             if (replace) {
+               document.location = url
+             }
+           })
+         });
+       } else {
+         if (replace) {
+           document.location = url
+         }
+       }
+     }
+
+     function formSubmit(id, label, eventName = 'sign_up') {
+       if (typeof(dataLayer) !== "undefined") {
+         var form = document.getElementById(id);
+         form.addEventListener('submit', function(event) {
+           event.preventDefault();
+           dataLayer.push({
+             "event": "site_event",
+             "event_action": eventName,
+             "event_category": "engagement",
+             "event_label": label,
+             "eventCallback": withTimeout(() => form.submit())
+           });
+         });
+       }
+      }
+    </script>
+    
+<style>
+      /* Ajustes globales para asegurar que el contenedor ocupe la pantalla real */
+      #splash-page-container {
+        height: 100vh !important;
+        height: -webkit-fill-available !important;
+      }
+
+      /* FIX LOGO PROPORTIONS Y ESPACIO SUPERIOR */
+      #splash-form-logo-container {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+        text-align: center !important;
+        padding-top: 0px !important;    
+        margin-top: -30px !important;   
+        padding-bottom: 0px !important; 
+        margin-bottom: 5px !important;  
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+      }
+
+      #splash-logo {
+        width: auto !important;
+        max-width: 520px !important; 
+        height: auto !important;
+        max-height: 260px !important;   
+        object-fit: contain !important;
+        display: block !important;
+      }
+
+      /* CONTENEDOR DE TEXTO - ALINEADO A LA IZQUIERDA ORIGINAL */
+      #splash-form-header-container {
+        margin-top: 0px !important;   
+        padding-top: 0px !important;
+        padding-bottom: 10px !important;
+        text-align: left !important;    
+      }
+
+      /* FUERZA EL TEXTO A BLANCO ABSOLUTO (MATA EL AZUL DE LA PLANTILLA) */
+      #splash-form-subheader, 
+      #splash-form-subheader *,
+      #splash-form h2,
+      .form-row label {
+        color: #ffffff !important;      
+        text-shadow: 1px 1px 4px rgba(0,0,0,0.6) !important; 
+        text-align: left !important;    
+      }
+
+      #splash-form-subheader {
+        margin-top: 0px !important;
+        font-size: 1.25rem !important;
+        line-height: 1.4 !important;
+        font-weight: 700 !important;
+      }
+
+      fieldset {
+        padding-top: 0px !important;
+        margin-top: 0px !important;
+      }
+      
+      #splash-form {
+        padding-top: 0px !important; 
+      }
+
+      /* Fix para el logo del footer móvil */
+      #mobileFooterNav {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        height: auto !important;
+        padding: 15px 0 !important;
+      }
+
+      #mobileFooterNav img.logo {
+        width: auto !important;
+        max-width: 360px !important; 
+        height: auto !important;
+        max-height: 140px !important; 
+        object-fit: contain !important;
+      }
+
+      /* SOLUCIÓN AL FORMATO DEL PLACEHOLDER DE NOMBRE */
+      #splash-name-input input[type="text"] {
+        font-family: inherit !important;
+        font-size: 14px !important;
+        text-transform: none !important;
+      }
+
+      /* Homologa el estilo del placeholder del input de texto con el de email */
+      #splash-name-input input::placeholder {
+        font-family: inherit !important;
+        font-size: 14px !important;
+        text-transform: none !important;
+        font-weight: normal !important;
+        opacity: 1 !important;
+      }
+      
+      /* FORZAR TEXTO DEL FOOTER A BLANCO ABSOLUTO (PC Y MÓVIL) */
+      #paid-for {
+        color: #ffffff !important;
+        opacity: 1 !important;
+      }
+      
+      .footer-paid-for, 
+      .footer-paid-for * {
+        color: #ffffff !important;
+      }
+
+      .big-section {
+        color: #ffffff !important;
+      }
+      
+      /* Forzar que el formulario se adapte en pantallas chicas */
+      @media (max-width: 768px) {
+        #splash-page-form-container {
+          width: 100% !important;
+          padding: 10px !important;
+          box-sizing: border-box !important;
+        }
+        #splash-form {
+          padding: 15px !important;
+          width: 100% !important;
+          box-sizing: border-box !important;
+        }
+        #splash-form-header {
+          font-size: 1.6rem !important;
+          line-height: 1.3 !important;
+        }
+        #splash-form-subheader {
+          margin-top: 0px !important;
+        }
+        #input-row.form-row {
+          display: flex !important;
+          flex-direction: column !important;
+          gap: 10px !important;
+        }
+        #input-row.form-row > div {
+          width: 100% !important;
+          margin: 0 !important;
+        }
+        .field-input {
+          width: 100% !important;
+          box-sizing: border-box !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="lang-en">
+    <div style="top: 0px; right: 0px; z-index: 9;" class="mobile-menu">
+      <div id="social-container" class="social-container">
+        <a href="https://www.facebook.com/OcasioCortez/">
+          <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+             viewBox="0 0 249.6 244.3" style="enable-background:new 0 0 249.6 244.3; height: 40px;" xml:space="preserve">
+          <style type="text/css">
+            .st0{fill-rule:evenodd;clip-rule:evenodd;fill: #3C2D82;}
+            .st1{fill: #3C2D82;}
+          </style>
+          <g>
+            <path class="st0" d="M133.5,177.5V124h17.3l2.6-20.8h-19.8V89.9c0-6,1.6-10.1,9.9-10.1l10.6,0V61.2c-1.8-0.3-8.1-0.8-15.5-0.8
+              c-15.3,0-25.8,9.7-25.8,27.5v15.4H95.5V124h17.3v53.4H133.5z"/>
+            <path class="st1" d="M124.8,238.9c-64.4,0-116.7-52.4-116.7-116.7C8.1,57.8,60.4,5.4,124.8,5.4c64.4,0,116.7,52.4,116.7,116.7
+              C241.5,186.5,189.1,238.9,124.8,238.9z M124.8,24.2c-54,0-98,44-98,98c0,54,44,98,98,98c54,0,98-44,98-98
+              C222.8,68.1,178.8,24.2,124.8,24.2z"/>
+          </g>
+          </svg>
+        </a>
+        <a href="https://twitter.com/AOC">
+          <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+             viewBox="0 0 249.6 244.3" style="enable-background:new 0 0 249.6 244.3; height: 40px;" xml:space="preserve">
+          <style type="text/css">
+            .st0{fill-rule:evenodd;clip-rule:evenodd;fill: #3C2D82;}
+          </style>
+          <g>
+            <path class="st0" d="M183.4,75.2c-1.8,5.8-5.6,10.6-10.6,13.6c4.9-0.6,9.5-1.9,13.8-3.9c-3.2,4.9-7.3,9.3-12,12.8
+              c0,1,0.1,2.1,0.1,3.2c0,32.6-24.2,70.1-68.4,70.1c-13.6,0-26.2-4.1-36.8-11.1c1.9,0.2,3.8,0.3,5.7,0.3c11.3,0,21.6-3.9,29.8-10.6
+              c-10.5-0.2-19.4-7.3-22.4-17.1c1.5,0.3,3,0.4,4.5,0.4c2.2,0,4.3-0.3,6.3-0.9c-11-2.3-19.3-12.2-19.3-24.2v-0.3
+              c3.2,1.8,7,3,10.9,3.1c-6.4-4.4-10.7-12-10.7-20.5c0-4.5,1.2-8.7,3.3-12.4c11.9,14.9,29.6,24.7,49.5,25.8c-0.4-1.8-0.6-3.7-0.6-5.6
+              c0-13.6,10.8-24.6,24-24.6c6.9,0,13.2,3,17.5,7.8C173.6,80,178.7,78,183.4,75.2 M241.5,122.2c0-64.4-52.4-116.7-116.7-116.7
+              S8.1,57.8,8.1,122.2s52.4,116.7,116.7,116.7S241.5,122.2,241.5,122.2z M222.8,122.2c0,54-44,98-98,98s-98-44-98-98
+              c0-54,44-98,98-98S222.8,68.1,222.8,122.2z"/>
+          </g>
+          </svg>
+        </a>
+        <a href="">
+          <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+             viewBox="0 0 249.6 244.3" style="enable-background:new 0 0 249.6 244.3; height: 40px;" xml:space="preserve">
+          <style type="text/css">
+            .st0{fill: #3C2D82;}
+          </style>
+          <g>
+            <path class="st0" d="M124.8,238.9c-64.4,0-116.7-52.4-116.7-116.7C8.1,57.8,60.4,5.4,124.8,5.4s116.7,52.4,116.7,116.7
+              C241.5,186.5,189.1,238.9,124.8,238.9z M124.8,24.2c-54,0-98,44-98,98s44,98,98,98s98-44,98-98C222.8,68.1,178.8,24.2,124.8,24.2z"
+              />
+          </g>
+          <path id="Instagram" class="st0" d="M163.2,71.8H86.4c-6.6,0-12,5.3-12,11.9v76.9c0,6.6,5.4,11.9,12,11.9h76.8c6.6,0,12-5.3,12-11.9
+            V83.7C175.2,77.1,169.8,71.8,163.2,71.8z M146.8,87.5c0-1.7,1.4-3.1,3.1-3.1h9.4c1.7,0,3.1,1.4,3.1,3.1V97c0,1.7-1.4,3.1-3.1,3.1
+            H150c-1.7,0-3.1-1.4-3.1-3.1V87.5z M124.9,102.9c10.7,0,19.4,8.7,19.4,19.3c0,10.7-8.7,19.3-19.4,19.3c-10.7,0-19.4-8.7-19.4-19.3
+            C105.5,111.6,114.2,102.9,124.9,102.9z M165.7,159.9c0,1.7-1.4,3.1-3.1,3.1H87c-1.7,0-3.1-1.4-3.1-3.1v-47.2h12.6
+            c-1.6,2.4-2.2,6.8-2.2,9.6c0,16.9,13.8,30.6,30.6,30.6c16.9,0,30.7-13.7,30.7-30.6c0-2.8-0.4-7.1-2.4-9.6h12.6V159.9z"/>
+          </svg>
+        </a>
+      </div>
+      <div class="menu-button"></div>
+    </div>
+
+
+    
+    <main class="main desktop" role="main">
+      <div id="splash-page-container" style="position: relative; width: 100vw; height: 100vh; overflow: hidden;">
+        
+        <video autoplay loop muted playsinline style="position: absolute; top: 50%; left: 50%; width: 100vw; height: 100vh; min-width: 100%; min-height: 100%; object-fit: cover; transform: translate(-50%, -50%); z-index: 1;">
+          <source src="vidpaz.mp4" type="video/mp4">
+          Tu navegador no soporta video.
+        </video>
+
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.3); z-index: 2; pointer-events: none;"></div>
+
+        <div id="splash-page-background" style="position: relative; z-index: 3; background: transparent !important; width: 100%; height: 100%;">
+          <div id="splash-page-form-container">
+            <form id="splash-page-form" method="post" >
+              <div id="splash-form-logo-container">
+                <img id="splash-logo" src="logo-paz.png"/>
+              </div>
+              <input type="hidden" name="_csrf_token" value="AlUEPCxAOSsgAUofHRU7dXJ4JxRnLlEV54vRf-cZSH9Q-FA7A0DS2MbY" />
+              <fieldset>
+                <div id="splash-form">
+                  <div id="splash-form-header-container">
+                    <h2 id="splash-form-header">
+                      Inspirando un cambio positivo.<br>
+                      Un espacio dedicado a la paz, la armonía y la comunidad en NR<br>
+                      ¡Únete ya!
+                    </h2>
+                  </div>
+
+                  <!-- CONTENEDOR DE INPUTS CORREGIDO -->
+                  <div id="input-row" class="form-row">
+                    <div id="splash-name-input">
+                  <!--      <label for="name">Nombre Apellido</label>  -->
+                      <input type="text" class="field-input" id="name" name="name" placeholder="Nombre y Apellido*" required="required" />
+                    </div>
+
+                    <div id="splash-email-input">
+                 <!--      <label for="email">Email</label>--> 
+                      <input type="email" class="field-input" id="email" name="email" placeholder="Email*" required="required" />
+                    </div>
+
+                    <div id="splash-phone-input">
+             <!--        <label for="phone">Teléfono</label> -->  
+                      <input type="tel" class="field-input" id="phone" name="phone" placeholder="Número a 10 digitos" />
+                    </div>
+                  </div>
+
+                     <div id="button-row" class="form-row">
+                    <input id="join-submit" type="submit" class="button" placeholder="Join Us" value="¡Únete!" />
+                  </div>
+                  <input type="hidden" name="action_source" value="splash" />
+                  <p class="disclaimer"> Aviso de privacidad.</p>
+                  <div class="divider"></div>
+             
+                  
+                </div>
+              </fieldset>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div id="mobileFooterNav">
+        <a href="">
+          <img class="logo" src="logo-paz1.png"/>
+        </a>
+      </div>
+              <footer>
+        <div class="footer-info section">
+          <div class="container">
+            <div class="contacts">
+              <div class="contact">
+                Contáctanos: <a class="link" href="https://www.paznicolasromero" onclick="footerClick('mailto:contacto@paznicolasromero.com', 'Contacto | contacto@paznicolasromero.com'); return false;">contacto@paznicolasromero.com</a>
+              </div>
+          <div >
+              <a>Nicolás Romero</a>
+      <!--         <a class="link" href="" onclick="footerClick('/accessibility', 'Estado de México'); return false;">Estado de México</a>
+              <a class="link" href="" onclick="footerClick('/privacy', 'Aviso de Privacidad'); return false;">Aviso de Privacidad</a>
+        -->    </div>   
+          </div>
+        </div>
+       
+        <div class="footer-paid-for section">
+          <div id="paid-for">
+            Partido Político PAZ Nicolás Romero
+          </div>
+        </div>
+      </footer>
+
+      <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+      <script>
+       function footerClick(url, label) {
+         linkClick(url, 'Link', `Footer | ${label}`)
+       }
+      </script>
+
+      <script>
+       formSubmit('splash-page-form', 'Splash | Join Us');
+      </script>
+    </main>
+
+    <script>
+      window.name = "Partido Paz | Nicolás Romero";
+      window.district = "Paz Nicolás Romero";
+      window.mobile = false;
+      window.heroTextColor = "white";
+     /*    window.donateUrl = "https://secure.actblue.com/donate/ocasio2020";*/
+      window.aboutEnabled = "false";
+    </script>
+    <script src="js/app-7006eb94de95980fa258b723644ad8ea.js%3Fvsn=d"></script>
+  </body>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/flexibility/2.0.1/flexibility.js"></script>
+  <script>
+    flexibility(document.documentElement);
+  </script>
+</html>
